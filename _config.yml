@@ -1,0 +1,14 @@
+title: TurtleBowl
+description: A TurtleBot3 that bowls with a printed bat. EECS C106A, Fall 2026.
+theme: jekyll-theme-architect
+show_downloads: false
+baseurl: "/106a-project"
+url: "https://alokthakrar.github.io"
+# real_video: "https://www.youtube.com/embed/VIDEO_ID"   # uncomment and set to embed hardware footage as Video 2
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: null
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links

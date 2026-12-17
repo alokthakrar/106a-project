@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}" media="screen" type="text/css">
+    <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print" type="text/css">
+{% seo %}
+    {% include head-custom.html %}
+  </head>
+
+  <body>
+    <header>
+      <div class="inner">
+        <a href="{{ '/' | relative_url }}">
+          <h1>{{ site.title }}</h1>
+        </a>
+        <h2>{{ site.description }}</h2>
+        <a href="#demo" class="button"><small>Watch the</small> demo</a>
+      </div>
+    </header>
+
+    <div id="content-wrapper">
+      <div class="inner clearfix">
+        <section id="main-content">
+          {{ content }}
+        </section>
+
+        <aside id="sidebar">
+          <p class="toc-title">Contents</p>
+          <ol class="toc">
+            <li><a href="#demo">Demo</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#three-key-challenges">Three key challenges</a></li>
+            <li><a href="#design">Design</a></li>
+            <li><a href="#hardware">Hardware</a></li>
+            <li><a href="#perception">Perception</a></li>
+            <li><a href="#planning">Planning</a></li>
+            <li><a href="#control">Control</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#additional-materials">Materials</a></li>
+          </ol>
+          <p class="repo-owner">EECS C106A / 206A, Fall 2026, UC Berkeley.</p>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
