@@ -211,7 +211,6 @@ Several things remain undone. The hardware launch table and rolling resistance s
 
 Tiger Zhang, Namwook Lee, Divit Chopra and Alok Thakrar.
 
-By the commit history, Tiger Zhang built the first full simulation and perception pipeline with the front-mounted funnel, wrote the November audit of the simulator, wrote the pin and ball detectors that ran on the robot, and ran the hardware sessions. Namwook Lee wrote the original MuJoCo feasibility study of ram, bat and kicker designs, built the point-cloud and depth-camera perception variant and the ball-only bat demonstration, and maintained the team repository. Alok Thakrar designed and printed the bat and the pins, built the simulator model from the ROBOTIS TurtleBot3 mesh, wrote the closed-loop bat planner and launch tables, the safety node and the deployment tools, and ran the sensitivity study in Figure 6. Divit Chopra was part of the team throughout.
 
 ## Additional materials
 
